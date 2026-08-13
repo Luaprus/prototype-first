@@ -1,0 +1,4 @@
+interface:
+  display_name: "原型优先"
+  short_description: "发现新灵感时先询问，再用最小核心原型快速验证产品方向"
+  default_prompt: "使用 $prototype-first 将这个新想法先做成最小核心原型验证效果。"
